@@ -61,7 +61,7 @@ export default function ScanCoupon(props): JSX.Element {
         styles.horizontalPadding,
         {paddingTop: 30, height: '100%'},
       ]}>
-      <View style={[styles.centerContainer, styles.mb60]}>
+      <View style={[styles.centerContainer, styles.mb40]}>
         <Image
           source={require('../../assets/images/MBC_logo_white.png')}
           style={{width: 120, height: 65}}
@@ -71,7 +71,7 @@ export default function ScanCoupon(props): JSX.Element {
         <View
           style={[
             componentStyles.mainContainer,
-            styles.mb30,
+            styles.mb10,
             styles.horizontalPadding,
           ]}>
           <Text
@@ -116,6 +116,24 @@ export default function ScanCoupon(props): JSX.Element {
               componentStyles.secondaryButton,
               styles.horizontalPadding,
               backgroundColors.quaternary,
+              styles.mb10,
+            ]}
+            onPress={() => props.navigation.navigate('EnterCoupon')}>
+            <Text
+              style={[
+                fonts.primarySmall,
+                styles.textAlignC,
+                fontColors.primary,
+                {textTransform: 'uppercase'},
+              ]}>
+              Escribir codigo
+            </Text>
+          </Pressable>
+          <Pressable
+            style={[
+              componentStyles.secondaryButton,
+              styles.horizontalPadding,
+              backgroundColors.lightGray,
               styles.mb10,
             ]}
             onPress={() => props.navigation.navigate('AdminView')}>
